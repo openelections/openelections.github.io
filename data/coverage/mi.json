@@ -1,6 +1,363 @@
 {
  "elections": [
   {
+   "county": false,
+   "county_counties": [],
+   "county_derivable": true,
+   "county_missing": [],
+   "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__alger__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__allegan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__alpena__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__arenac__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__baraga__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__barry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__bay__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__benzie__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__calhoun__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__cass__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__charlevoix__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__cheboygan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__chippewa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__clare__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__clinton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__crawford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__dickinson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__eaton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__emmet__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__genesee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__gladwin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__grand_traverse__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__gratiot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__hillsdale__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__houghton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__ingham__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__ionia__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__iosco__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__iron__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__isabella__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__jackson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__kalamazoo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__lake__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__leelanau__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__lenawee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__livingston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__mackinac__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__manistee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__marquette__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__mason__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__mecosta__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__midland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__missaukee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__monroe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__montcalm__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__montmorency__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__muskegon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__newaygo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__oakland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__oceana__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__ontonagon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__oscoda__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__ottawa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__roscommon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__saginaw__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__sanilac__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__schoolcraft__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__shiawassee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__st_joseph__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__tuscola__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__van_buren__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__wayne__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__mi__general__wexford__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Alger County",
+    "Allegan County",
+    "Alpena County",
+    "Arenac County",
+    "Baraga County",
+    "Barry County",
+    "Bay County",
+    "Benzie County",
+    "Calhoun County",
+    "Cass County",
+    "Charlevoix County",
+    "Cheboygan County",
+    "Chippewa County",
+    "Clare County",
+    "Clinton County",
+    "Crawford County",
+    "Dickinson County",
+    "Eaton County",
+    "Emmet County",
+    "Genesee County",
+    "Gladwin County",
+    "Grand Traverse County",
+    "Gratiot County",
+    "Hillsdale County",
+    "Houghton County",
+    "Ingham County",
+    "Ionia County",
+    "Iosco County",
+    "Iron County",
+    "Isabella County",
+    "Jackson County",
+    "Kalamazoo County",
+    "Kent County",
+    "Lake County",
+    "Leelanau County",
+    "Lenawee County",
+    "Livingston County",
+    "Mackinac County",
+    "Manistee County",
+    "Marquette County",
+    "Mason County",
+    "Mecosta County",
+    "Midland County",
+    "Missaukee County",
+    "Monroe County",
+    "Montcalm County",
+    "Montmorency County",
+    "Muskegon County",
+    "Newaygo County",
+    "Oakland County",
+    "Oceana County",
+    "Ontonagon County",
+    "Oscoda County",
+    "Ottawa County",
+    "Roscommon County",
+    "Saginaw County",
+    "Sanilac County",
+    "Schoolcraft County",
+    "Shiawassee County",
+    "St. Joseph County",
+    "Tuscola County",
+    "Van Buren County",
+    "Wayne County",
+    "Wexford County"
+   ],
+   "precinct_missing": [
+    "Alcona County",
+    "Antrim County",
+    "Berrien County",
+    "Branch County",
+    "Delta County",
+    "Gogebic County",
+    "Huron County",
+    "Kalkaska County",
+    "Keweenaw County",
+    "Lapeer County",
+    "Luce County",
+    "Macomb County",
+    "Menominee County",
+    "Ogemaw County",
+    "Osceola County",
+    "Otsego County",
+    "Presque Isle County",
+    "St. Clair County",
+    "Washtenaw County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
    "county": true,
    "county_counties": [],
    "county_derivable": false,
@@ -4007,7 +4364,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-11-29T15:40:39Z",
+ "generated_at": "2026-11-30T19:27:22Z",
  "repo": "openelections-data-mi",
  "state": "mi",
  "total_counties": 83
