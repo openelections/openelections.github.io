@@ -1,6 +1,616 @@
 {
  "elections": [
   {
+   "county": false,
+   "county_counties": [],
+   "county_derivable": true,
+   "county_missing": [],
+   "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__adair__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__allen__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__anderson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__ballard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__barren__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__bath__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__bell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__boone__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__bourbon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__boyd__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__boyle__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__bracken__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__breckinridge__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__bullitt__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__butler__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__caldwell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__calloway__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__campbell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__carlisle__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__carter__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__casey__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__christian__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__clark__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__clay__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__clinton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__crittenden__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__cumberland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__daviess__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__edmonson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__elliott__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__estill__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__fayette__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__fleming__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__floyd__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__franklin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__fulton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__gallatin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__garrard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__grant__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__graves__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__grayson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__green__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__greenup__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__hancock__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__hardin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__harlan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__harrison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__hart__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__henderson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__henry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__hickman__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__hopkins__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__jackson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__jefferson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__jessamine__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__johnson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__kenton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__knott__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__knox__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__larue__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__laurel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__lawrence__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__lee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__leslie__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__letcher__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__lewis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__lincoln__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__livingston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__logan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__lyon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__madison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__magoffin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__marion__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__marshall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__martin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__mason__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__mccracken__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__mccreary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__mclean__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__meade__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__menifee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__mercer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__metcalfe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__monroe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__morgan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__muhlenberg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__nelson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__nicholas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__ohio__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__oldham__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__owen__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__owsley__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__pendleton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__perry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__pike__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__powell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__pulaski__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__robertson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__rockcastle__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__russell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__scott__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__shelby__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__simpson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__spencer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__taylor__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__todd__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__trigg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__trimble__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__union__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__warren__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__wayne__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__webster__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__whitley__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__wolfe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ky__general__woodford__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Adair County",
+    "Allen County",
+    "Anderson County",
+    "Ballard County",
+    "Barren County",
+    "Bath County",
+    "Bell County",
+    "Boone County",
+    "Bourbon County",
+    "Boyd County",
+    "Boyle County",
+    "Bracken County",
+    "Breckinridge County",
+    "Bullitt County",
+    "Butler County",
+    "Caldwell County",
+    "Calloway County",
+    "Campbell County",
+    "Carlisle County",
+    "Carroll County",
+    "Carter County",
+    "Casey County",
+    "Christian County",
+    "Clark County",
+    "Clay County",
+    "Clinton County",
+    "Crittenden County",
+    "Cumberland County",
+    "Daviess County",
+    "Edmonson County",
+    "Elliott County",
+    "Estill County",
+    "Fayette County",
+    "Fleming County",
+    "Floyd County",
+    "Franklin County",
+    "Fulton County",
+    "Gallatin County",
+    "Garrard County",
+    "Grant County",
+    "Graves County",
+    "Grayson County",
+    "Green County",
+    "Greenup County",
+    "Hancock County",
+    "Hardin County",
+    "Harlan County",
+    "Harrison County",
+    "Hart County",
+    "Henderson County",
+    "Henry County",
+    "Hickman County",
+    "Hopkins County",
+    "Jackson County",
+    "Jefferson County",
+    "Jessamine County",
+    "Johnson County",
+    "Kenton County",
+    "Knott County",
+    "Knox County",
+    "Larue County",
+    "Laurel County",
+    "Lawrence County",
+    "Lee County",
+    "Leslie County",
+    "Letcher County",
+    "Lewis County",
+    "Lincoln County",
+    "Livingston County",
+    "Logan County",
+    "Lyon County",
+    "Madison County",
+    "Magoffin County",
+    "Marion County",
+    "Marshall County",
+    "Martin County",
+    "Mason County",
+    "McCracken County",
+    "McCreary County",
+    "McLean County",
+    "Meade County",
+    "Menifee County",
+    "Mercer County",
+    "Metcalfe County",
+    "Monroe County",
+    "Montgomery County",
+    "Morgan County",
+    "Muhlenberg County",
+    "Nelson County",
+    "Nicholas County",
+    "Ohio County",
+    "Oldham County",
+    "Owen County",
+    "Owsley County",
+    "Pendleton County",
+    "Perry County",
+    "Pike County",
+    "Powell County",
+    "Pulaski County",
+    "Robertson County",
+    "Rockcastle County",
+    "Russell County",
+    "Scott County",
+    "Shelby County",
+    "Simpson County",
+    "Spencer County",
+    "Taylor County",
+    "Todd County",
+    "Trigg County",
+    "Trimble County",
+    "Union County",
+    "Warren County",
+    "Washington County",
+    "Wayne County",
+    "Webster County",
+    "Whitley County",
+    "Wolfe County",
+    "Woodford County"
+   ],
+   "precinct_missing": [
+    "Breathitt County",
+    "Rowan County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
    "county": true,
    "county_counties": [],
    "county_derivable": false,
@@ -10837,7 +11447,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-11-30T19:27:16Z",
+ "generated_at": "2026-12-02T02:55:06Z",
  "repo": "openelections-data-ky",
  "state": "ky",
  "total_counties": 120
