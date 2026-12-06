@@ -1,6 +1,1356 @@
 {
- "elections": [],
- "generated_at": "2026-12-05T15:45:24Z",
+ "elections": [
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "county",
+     "path": "2026/20261103__md__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/20261103__md__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__md__general__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2026-06-23",
+   "files": [
+    {
+     "level": "county",
+     "path": "2026/20260623__md__primary__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/20260623__md__primary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260623__md__primary__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "primary"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2024-11-05",
+   "files": [
+    {
+     "level": "county",
+     "path": "2024/20241105__md__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/20241105__md__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20241105__md__general__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2024-05-14",
+   "files": [
+    {
+     "level": "county",
+     "path": "2024/20240514__md__primary__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/20240514__md__primary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2024/counties/20240514__md__primary__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "primary"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2022-11-08",
+   "files": [
+    {
+     "level": "county",
+     "path": "2022/20221108__md__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/20221108__md__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20221108__md__general__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2022-07-19",
+   "files": [
+    {
+     "level": "county",
+     "path": "2022/20220719__md__primary__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/20220719__md__primary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2022/counties/20220719__md__primary__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "primary"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2020-11-03",
+   "files": [
+    {
+     "level": "county",
+     "path": "2020/20201103__md__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/20201103__md__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2020/counties/20201103__md__general__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2020-06-02",
+   "files": [
+    {
+     "level": "county",
+     "path": "2020/20200602__md__primary__county.csv"
+    }
+   ],
+   "label": "",
+   "precinct": false,
+   "precinct_counties": [],
+   "precinct_missing": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Baltimore County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "St. Mary's County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County"
+   ],
+   "precinct_statewide": false,
+   "type": "primary"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2018-11-06",
+   "files": [
+    {
+     "level": "county",
+     "path": "2018/20181106__md__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/20181106__md__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20181106__md__general__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
+   "date": "2018-06-26",
+   "files": [
+    {
+     "level": "county",
+     "path": "2018/20180626__md__primary__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/20180626__md__primary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__anne_arundel__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__baltimore_city__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__baltimore_county__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__calvert__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__caroline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__carroll__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__cecil__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__charles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__dorchester__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__frederick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__garrett__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__harford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__kent__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__montgomery__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__prince_georges__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__queen_annes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__saint_marys__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__talbot__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__wicomico__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180626__md__primary__worcester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County",
+    "baltimore city",
+    "baltimore county",
+    "saint marys"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "primary"
+  }
+ ],
+ "generated_at": "2026-12-06T15:46:41Z",
  "repo": "openelections-data-md",
  "state": "md",
  "total_counties": 23
