@@ -36,6 +36,287 @@
    "county_derivable": false,
    "county_missing": [],
    "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__beaver__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__beaver__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__box_elder__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__box_elder__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__cache__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__cache__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__carbon__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__carbon__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__daggett__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__daggett__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__davis__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__davis__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__duchesne__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__duchesne__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__emery__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__emery__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__garfield__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__grand__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__grand__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__iron__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__iron__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__juab__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__kane__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__millard__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__millard__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__morgan__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__piute__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__rich__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__rich__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__salt_lake__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__salt_lake__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__san_juan__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__sanpete__county.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__sevier__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__sevier__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__summit__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__summit__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__tooele__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__tooele__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__uintah__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__uintah__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__utah__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__utah__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__wasatch__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__wasatch__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__washington__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__washington__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__wayne__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__wayne__precinct.csv"
+    },
+    {
+     "level": "county",
+     "path": "2026/counties/20261103__ut__general__weber__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ut__general__weber__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Beaver County",
+    "Box Elder County",
+    "Cache County",
+    "Carbon County",
+    "Daggett County",
+    "Davis County",
+    "Duchesne County",
+    "Emery County",
+    "Grand County",
+    "Iron County",
+    "Millard County",
+    "Rich County",
+    "Salt Lake County",
+    "Sevier County",
+    "Summit County",
+    "Tooele County",
+    "Uintah County",
+    "Utah County",
+    "Wasatch County",
+    "Washington County",
+    "Wayne County",
+    "Weber County"
+   ],
+   "precinct_missing": [
+    "Garfield County",
+    "Juab County",
+    "Kane County",
+    "Morgan County",
+    "Piute County",
+    "San Juan County",
+    "Sanpete County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [
+    "Beaver County",
+    "Box Elder County",
+    "Cache County",
+    "Carbon County",
+    "Daggett County",
+    "Davis County",
+    "Duchesne County",
+    "Emery County",
+    "Garfield County",
+    "Grand County",
+    "Iron County",
+    "Juab County",
+    "Kane County",
+    "Millard County",
+    "Morgan County",
+    "Piute County",
+    "Rich County",
+    "Salt Lake County",
+    "San Juan County",
+    "Sanpete County",
+    "Sevier County",
+    "Summit County",
+    "Tooele County",
+    "Uintah County",
+    "Utah County",
+    "Wasatch County",
+    "Washington County",
+    "Wayne County",
+    "Weber County"
+   ],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": false,
    "date": "2026-06-23",
    "files": [
     {
@@ -1908,7 +2189,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-08T18:43:11Z",
+ "generated_at": "2026-12-09T21:16:58Z",
  "repo": "openelections-data-ut",
  "state": "ut",
  "total_counties": 29
