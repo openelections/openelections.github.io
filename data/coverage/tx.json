@@ -6,6 +6,802 @@
    "county_derivable": false,
    "county_missing": [],
    "county_statewide": true,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "county",
+     "path": "2026/20261103__tx__general__county.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__anderson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__aransas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__archer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__atascosa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__austin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bandera__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bastrop__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__blanco__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bosque__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bowie__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__brazoria__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__brewster__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__briscoe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__brown__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__caldwell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__calhoun__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__callahan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__camp__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__cass__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__chambers__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__cherokee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__childress__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__clay__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__collin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__collingsworth__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__colorado__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__comal__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__comanche__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__cooke__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__dawson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__delta__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__denton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__dewitt__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__dickens__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__ector__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__edwards__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__el_paso__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__ellis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__fayette__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__fisher__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__fort_bend__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__franklin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__gaines__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__galveston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__gillespie__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__glasscock__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__gray__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__grayson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__gregg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hale__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__harris__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__harrison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hays__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hemphill__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__henderson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hidalgo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hood__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hopkins__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__houston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hudspeth__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hutchinson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__irion__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jack__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jasper__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jeff_davis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jim_hogg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jim_wells__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jones__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__karnes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kendall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kenedy__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kerr__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kimble__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kleberg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__leon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__liberty__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__limestone__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__lipscomb__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__live_oak__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__llano__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__lubbock__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__lynn__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__madison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__matagorda__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__mcculloch__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__mclennan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__medina__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__mitchell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__moore__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__nacogdoches__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__navarro__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__newton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__nolan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__ochiltree__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__oldham__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__palo_pinto__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__parker__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__parmer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__potter__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__randall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__red_river__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__reeves__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__refugio__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__roberts__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__rockwall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__runnels__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__san_jacinto__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__scurry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__sherman__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__smith__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__somervell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__starr__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__stonewall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__sutton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__taylor__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__terrell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__tom_green__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__travis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__trinity__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__upshur__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__uvalde__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__van_zandt__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__walker__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__waller__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__wilson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__winkler__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__wise__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Anderson County",
+    "Aransas County",
+    "Archer County",
+    "Atascosa County",
+    "Austin County",
+    "Bandera County",
+    "Bastrop County",
+    "Bell County",
+    "Blanco County",
+    "Bosque County",
+    "Bowie County",
+    "Brazoria County",
+    "Brewster County",
+    "Briscoe County",
+    "Brown County",
+    "Caldwell County",
+    "Calhoun County",
+    "Callahan County",
+    "Camp County",
+    "Cass County",
+    "Chambers County",
+    "Cherokee County",
+    "Childress County",
+    "Clay County",
+    "Collin County",
+    "Collingsworth County",
+    "Colorado County",
+    "Comal County",
+    "Comanche County",
+    "Cooke County",
+    "Dawson County",
+    "DeWitt County",
+    "Delta County",
+    "Denton County",
+    "Dickens County",
+    "Ector County",
+    "Edwards County",
+    "El Paso County",
+    "Ellis County",
+    "Fayette County",
+    "Fisher County",
+    "Fort Bend County",
+    "Franklin County",
+    "Gaines County",
+    "Galveston County",
+    "Gillespie County",
+    "Glasscock County",
+    "Gray County",
+    "Grayson County",
+    "Gregg County",
+    "Hale County",
+    "Harris County",
+    "Harrison County",
+    "Hays County",
+    "Hemphill County",
+    "Henderson County",
+    "Hidalgo County",
+    "Hood County",
+    "Hopkins County",
+    "Houston County",
+    "Howard County",
+    "Hudspeth County",
+    "Hutchinson County",
+    "Irion County",
+    "Jack County",
+    "Jasper County",
+    "Jeff Davis County",
+    "Jim Hogg County",
+    "Jim Wells County",
+    "Jones County",
+    "Karnes County",
+    "Kendall County",
+    "Kenedy County",
+    "Kerr County",
+    "Kimble County",
+    "Kleberg County",
+    "Leon County",
+    "Liberty County",
+    "Limestone County",
+    "Lipscomb County",
+    "Live Oak County",
+    "Llano County",
+    "Lubbock County",
+    "Lynn County",
+    "Madison County",
+    "Matagorda County",
+    "McCulloch County",
+    "McLennan County",
+    "Medina County",
+    "Mitchell County",
+    "Moore County",
+    "Nacogdoches County",
+    "Navarro County",
+    "Newton County",
+    "Nolan County",
+    "Ochiltree County",
+    "Oldham County",
+    "Palo Pinto County",
+    "Parker County",
+    "Parmer County",
+    "Potter County",
+    "Randall County",
+    "Red River County",
+    "Reeves County",
+    "Refugio County",
+    "Roberts County",
+    "Rockwall County",
+    "Runnels County",
+    "San Jacinto County",
+    "Scurry County",
+    "Sherman County",
+    "Smith County",
+    "Somervell County",
+    "Starr County",
+    "Stonewall County",
+    "Sutton County",
+    "Taylor County",
+    "Terrell County",
+    "Tom Green County",
+    "Travis County",
+    "Trinity County",
+    "Upshur County",
+    "Uvalde County",
+    "Van Zandt County",
+    "Walker County",
+    "Waller County",
+    "Washington County",
+    "Wilson County",
+    "Winkler County",
+    "Wise County"
+   ],
+   "precinct_missing": [
+    "Andrews County",
+    "Angelina County",
+    "Armstrong County",
+    "Bailey County",
+    "Baylor County",
+    "Bee County",
+    "Bexar County",
+    "Borden County",
+    "Brazos County",
+    "Brooks County",
+    "Burleson County",
+    "Burnet County",
+    "Cameron County",
+    "Carson County",
+    "Castro County",
+    "Cochran County",
+    "Coke County",
+    "Coleman County",
+    "Concho County",
+    "Coryell County",
+    "Cottle County",
+    "Crane County",
+    "Crockett County",
+    "Crosby County",
+    "Culberson County",
+    "Dallam County",
+    "Dallas County",
+    "Deaf Smith County",
+    "Dimmit County",
+    "Donley County",
+    "Duval County",
+    "Eastland County",
+    "Erath County",
+    "Falls County",
+    "Fannin County",
+    "Floyd County",
+    "Foard County",
+    "Freestone County",
+    "Frio County",
+    "Garza County",
+    "Goliad County",
+    "Gonzales County",
+    "Grimes County",
+    "Guadalupe County",
+    "Hall County",
+    "Hamilton County",
+    "Hansford County",
+    "Hardeman County",
+    "Hardin County",
+    "Hartley County",
+    "Haskell County",
+    "Hill County",
+    "Hockley County",
+    "Hunt County",
+    "Jackson County",
+    "Jefferson County",
+    "Johnson County",
+    "Kaufman County",
+    "Kent County",
+    "King County",
+    "Kinney County",
+    "Knox County",
+    "La Salle County",
+    "Lamar County",
+    "Lamb County",
+    "Lampasas County",
+    "Lavaca County",
+    "Lee County",
+    "Loving County",
+    "Marion County",
+    "Martin County",
+    "Mason County",
+    "Maverick County",
+    "McMullen County",
+    "Menard County",
+    "Midland County",
+    "Milam County",
+    "Mills County",
+    "Montague County",
+    "Montgomery County",
+    "Morris County",
+    "Motley County",
+    "Nueces County",
+    "Orange County",
+    "Panola County",
+    "Pecos County",
+    "Polk County",
+    "Presidio County",
+    "Rains County",
+    "Reagan County",
+    "Real County",
+    "Robertson County",
+    "Rusk County",
+    "Sabine County",
+    "San Augustine County",
+    "San Patricio County",
+    "San Saba County",
+    "Schleicher County",
+    "Shackelford County",
+    "Shelby County",
+    "Stephens County",
+    "Sterling County",
+    "Swisher County",
+    "Tarrant County",
+    "Terry County",
+    "Throckmorton County",
+    "Titus County",
+    "Tyler County",
+    "Upton County",
+    "Val Verde County",
+    "Victoria County",
+    "Ward County",
+    "Webb County",
+    "Wharton County",
+    "Wheeler County",
+    "Wichita County",
+    "Wilbarger County",
+    "Willacy County",
+    "Williamson County",
+    "Wood County",
+    "Yoakum County",
+    "Young County",
+    "Zapata County",
+    "Zavala County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
+   "county": true,
+   "county_counties": [],
+   "county_derivable": false,
+   "county_missing": [],
+   "county_statewide": true,
    "date": "2026-03-03",
    "files": [
     {
@@ -37256,7 +38052,7 @@
    "type": "special"
   }
  ],
- "generated_at": "2026-12-09T21:16:57Z",
+ "generated_at": "2026-12-10T23:00:26Z",
  "repo": "openelections-data-tx",
  "state": "tx",
  "total_counties": 254
