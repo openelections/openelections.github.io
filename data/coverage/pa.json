@@ -14,7 +14,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__allegheny__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__armstrong__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__beaver__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__bedford__precinct.csv"
     },
     {
      "level": "precinct",
@@ -27,6 +39,18 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__pa__general__bucks__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__butler__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__cambria__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__cameron__precinct.csv"
     },
     {
      "level": "precinct",
@@ -46,11 +70,23 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__clinton__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__crawford__precinct.csv"
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__cumberland__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__dauphin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__delaware__precinct.csv"
     },
     {
      "level": "precinct",
@@ -62,7 +98,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__fayette__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__forest__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__franklin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__greene__precinct.csv"
     },
     {
      "level": "precinct",
@@ -82,6 +130,14 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__lackawanna__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__lancaster__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__lawrence__precinct.csv"
     },
     {
@@ -94,11 +150,23 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__luzerne__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__lycoming__precinct.csv"
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__mckean__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__mercer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__mifflin__precinct.csv"
     },
     {
      "level": "precinct",
@@ -114,11 +182,55 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__northampton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__northumberland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__perry__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__philadelphia__precinct.csv"
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__pike__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__potter__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__schuylkill__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__snyder__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__somerset__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__susquehanna__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__tioga__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__union__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__venango__precinct.csv"
     },
     {
      "level": "precinct",
@@ -130,6 +242,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__westmoreland__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__york__precinct.csv"
     }
    ],
@@ -137,73 +253,73 @@
    "precinct": true,
    "precinct_counties": [
     "Adams County",
+    "Allegheny County",
+    "Armstrong County",
     "Beaver County",
+    "Bedford County",
     "Berks County",
     "Blair County",
     "Bucks County",
+    "Butler County",
+    "Cambria County",
+    "Cameron County",
     "Carbon County",
     "Centre County",
     "Chester County",
     "Clearfield County",
+    "Clinton County",
     "Crawford County",
+    "Cumberland County",
     "Dauphin County",
+    "Delaware County",
     "Elk County",
     "Erie County",
+    "Fayette County",
+    "Forest County",
     "Franklin County",
+    "Greene County",
     "Huntingdon County",
     "Indiana County",
     "Jefferson County",
     "Juniata County",
+    "Lackawanna County",
+    "Lancaster County",
     "Lawrence County",
     "Lebanon County",
     "Lehigh County",
+    "Luzerne County",
     "Lycoming County",
+    "McKean County",
     "Mercer County",
+    "Mifflin County",
     "Monroe County",
     "Montgomery County",
     "Montour County",
-    "Philadelphia County",
-    "Tioga County",
-    "Washington County",
-    "Wayne County",
-    "York County"
-   ],
-   "precinct_missing": [
-    "Allegheny County",
-    "Armstrong County",
-    "Bedford County",
-    "Bradford County",
-    "Butler County",
-    "Cambria County",
-    "Cameron County",
-    "Clarion County",
-    "Clinton County",
-    "Columbia County",
-    "Cumberland County",
-    "Delaware County",
-    "Fayette County",
-    "Forest County",
-    "Fulton County",
-    "Greene County",
-    "Lackawanna County",
-    "Lancaster County",
-    "Luzerne County",
-    "McKean County",
-    "Mifflin County",
     "Northampton County",
     "Northumberland County",
     "Perry County",
+    "Philadelphia County",
     "Pike County",
     "Potter County",
     "Schuylkill County",
     "Snyder County",
     "Somerset County",
-    "Sullivan County",
     "Susquehanna County",
+    "Tioga County",
     "Union County",
     "Venango County",
-    "Warren County",
+    "Washington County",
+    "Wayne County",
     "Westmoreland County",
+    "York County"
+   ],
+   "precinct_missing": [
+    "Bradford County",
+    "Clarion County",
+    "Columbia County",
+    "Fulton County",
+    "Sullivan County",
+    "Warren County",
     "Wyoming County"
    ],
    "precinct_statewide": false,
@@ -9793,7 +9909,7 @@
    "type": "primary"
   }
  ],
- "generated_at": "2026-12-12T22:25:06Z",
+ "generated_at": "2026-12-13T21:52:50Z",
  "repo": "openelections-data-pa",
  "state": "pa",
  "total_counties": 67

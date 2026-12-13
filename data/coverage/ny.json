@@ -6,8 +6,236 @@
    "county_derivable": true,
    "county_missing": [],
    "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__albany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__allegany__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__bronx__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__cattaraugus__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__chautauqua__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__clinton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__columbia__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__erie__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__fulton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__hamilton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__kings__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__lewis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__livingston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__madison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__monroe__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__new_york__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__niagara__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__oneida__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__onondaga__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__ontario__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__orange__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__orleans__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__oswego__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__putnam__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__queens__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__rensselaer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__richmond__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__rockland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__saratoga__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__schuyler__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__seneca__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__st_lawrence__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__sullivan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__tioga__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__warren__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__westchester__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Albany County",
+    "Allegany County",
+    "Bronx County",
+    "Cattaraugus County",
+    "Chautauqua County",
+    "Clinton County",
+    "Columbia County",
+    "Erie County",
+    "Fulton County",
+    "Hamilton County",
+    "Kings County",
+    "Lewis County",
+    "Livingston County",
+    "Madison County",
+    "Monroe County",
+    "New York County",
+    "Niagara County",
+    "Oneida County",
+    "Onondaga County",
+    "Ontario County",
+    "Orange County",
+    "Orleans County",
+    "Oswego County",
+    "Putnam County",
+    "Queens County",
+    "Rensselaer County",
+    "Richmond County",
+    "Rockland County",
+    "Saratoga County",
+    "Schuyler County",
+    "Seneca County",
+    "St. Lawrence County",
+    "Sullivan County",
+    "Tioga County",
+    "Warren County",
+    "Westchester County"
+   ],
+   "precinct_missing": [
+    "Broome County",
+    "Cayuga County",
+    "Chemung County",
+    "Chenango County",
+    "Cortland County",
+    "Delaware County",
+    "Dutchess County",
+    "Essex County",
+    "Franklin County",
+    "Genesee County",
+    "Greene County",
+    "Herkimer County",
+    "Jefferson County",
+    "Montgomery County",
+    "Nassau County",
+    "Otsego County",
+    "Schenectady County",
+    "Schoharie County",
+    "Steuben County",
+    "Suffolk County",
+    "Tompkins County",
+    "Ulster County",
+    "Washington County",
+    "Wayne County",
+    "Wyoming County",
+    "Yates County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
+   "county": false,
+   "county_counties": [],
+   "county_derivable": true,
+   "county_missing": [],
+   "county_statewide": false,
    "date": "2026-06-23",
    "files": [
+    {
+     "level": "precinct",
+     "path": "2026/20260623__ny__primary__precinct.csv"
+    },
     {
      "level": "precinct",
      "path": "2026/counties/20260623__ny__primary__allegany__precinct.csv"
@@ -188,36 +416,8 @@
     "Washington County",
     "Westchester County"
    ],
-   "precinct_missing": [
-    "Albany County",
-    "Broome County",
-    "Cayuga County",
-    "Clinton County",
-    "Delaware County",
-    "Franklin County",
-    "Genesee County",
-    "Greene County",
-    "Hamilton County",
-    "Herkimer County",
-    "Jefferson County",
-    "Lewis County",
-    "Nassau County",
-    "Onondaga County",
-    "Ontario County",
-    "Rockland County",
-    "Schenectady County",
-    "Schoharie County",
-    "Schuyler County",
-    "Seneca County",
-    "Steuben County",
-    "Suffolk County",
-    "Tompkins County",
-    "Ulster County",
-    "Wayne County",
-    "Wyoming County",
-    "Yates County"
-   ],
-   "precinct_statewide": false,
+   "precinct_missing": [],
+   "precinct_statewide": true,
    "type": "primary"
   },
   {
@@ -1403,6 +1603,10 @@
     },
     {
      "level": "precinct",
+     "path": "2020/counties/20200623__ny__special__general__niagara__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2020/counties/20200623__ny__special__general__ontario__precinct.csv"
     },
     {
@@ -1420,6 +1624,7 @@
     "Erie County",
     "Genesee County",
     "Livingston County",
+    "Niagara County",
     "Ontario County",
     "Orleans County",
     "Wyoming County"
@@ -1453,7 +1658,6 @@
     "Montgomery County",
     "Nassau County",
     "New York County",
-    "Niagara County",
     "Oneida County",
     "Onondaga County",
     "Orange County",
@@ -3231,23 +3435,86 @@
    "type": "primary"
   },
   {
-   "county": false,
-   "county_counties": [],
-   "county_derivable": true,
-   "county_missing": [],
+   "county": true,
+   "county_counties": [
+    "primary county"
+   ],
+   "county_derivable": false,
+   "county_missing": [
+    "Albany County",
+    "Allegany County",
+    "Bronx County",
+    "Broome County",
+    "Cattaraugus County",
+    "Cayuga County",
+    "Chautauqua County",
+    "Chemung County",
+    "Chenango County",
+    "Clinton County",
+    "Columbia County",
+    "Cortland County",
+    "Delaware County",
+    "Dutchess County",
+    "Erie County",
+    "Essex County",
+    "Franklin County",
+    "Fulton County",
+    "Genesee County",
+    "Greene County",
+    "Hamilton County",
+    "Herkimer County",
+    "Jefferson County",
+    "Kings County",
+    "Lewis County",
+    "Livingston County",
+    "Madison County",
+    "Monroe County",
+    "Montgomery County",
+    "Nassau County",
+    "New York County",
+    "Niagara County",
+    "Oneida County",
+    "Onondaga County",
+    "Ontario County",
+    "Orange County",
+    "Orleans County",
+    "Oswego County",
+    "Otsego County",
+    "Putnam County",
+    "Queens County",
+    "Rensselaer County",
+    "Richmond County",
+    "Rockland County",
+    "Saratoga County",
+    "Schenectady County",
+    "Schoharie County",
+    "Schuyler County",
+    "Seneca County",
+    "St. Lawrence County",
+    "Steuben County",
+    "Suffolk County",
+    "Sullivan County",
+    "Tioga County",
+    "Tompkins County",
+    "Ulster County",
+    "Warren County",
+    "Washington County",
+    "Wayne County",
+    "Westchester County",
+    "Wyoming County",
+    "Yates County"
+   ],
    "county_statewide": false,
    "date": "2016-09-13",
    "files": [
     {
-     "level": "precinct",
+     "level": "county",
      "path": "2016/20160913__ny__primary_county.csv"
     }
    ],
    "label": "",
-   "precinct": true,
-   "precinct_counties": [
-    "primary county"
-   ],
+   "precinct": false,
+   "precinct_counties": [],
    "precinct_missing": [
     "Albany County",
     "Allegany County",
@@ -3316,10 +3583,75 @@
    "type": "election"
   },
   {
-   "county": false,
-   "county_counties": [],
-   "county_derivable": true,
-   "county_missing": [],
+   "county": true,
+   "county_counties": [
+    "counties"
+   ],
+   "county_derivable": false,
+   "county_missing": [
+    "Albany County",
+    "Allegany County",
+    "Bronx County",
+    "Broome County",
+    "Cattaraugus County",
+    "Cayuga County",
+    "Chautauqua County",
+    "Chemung County",
+    "Chenango County",
+    "Clinton County",
+    "Columbia County",
+    "Cortland County",
+    "Delaware County",
+    "Dutchess County",
+    "Erie County",
+    "Essex County",
+    "Franklin County",
+    "Fulton County",
+    "Genesee County",
+    "Greene County",
+    "Hamilton County",
+    "Herkimer County",
+    "Jefferson County",
+    "Kings County",
+    "Lewis County",
+    "Livingston County",
+    "Madison County",
+    "Monroe County",
+    "Montgomery County",
+    "Nassau County",
+    "New York County",
+    "Niagara County",
+    "Oneida County",
+    "Onondaga County",
+    "Ontario County",
+    "Orange County",
+    "Orleans County",
+    "Oswego County",
+    "Otsego County",
+    "Putnam County",
+    "Queens County",
+    "Rensselaer County",
+    "Richmond County",
+    "Rockland County",
+    "Saratoga County",
+    "Schenectady County",
+    "Schoharie County",
+    "Schuyler County",
+    "Seneca County",
+    "St. Lawrence County",
+    "Steuben County",
+    "Suffolk County",
+    "Sullivan County",
+    "Tioga County",
+    "Tompkins County",
+    "Ulster County",
+    "Warren County",
+    "Washington County",
+    "Wayne County",
+    "Westchester County",
+    "Wyoming County",
+    "Yates County"
+   ],
    "county_statewide": false,
    "date": "2016-06-28",
    "files": [
@@ -3344,7 +3676,7 @@
      "path": "2016/counties/20160628__ny__primary__queens__precinct.csv"
     },
     {
-     "level": "precinct",
+     "level": "county",
      "path": "2016/counties/20160628__ny__primary__us_house__counties.csv"
     }
    ],
@@ -3354,8 +3686,7 @@
     "Bronx County",
     "Chenango County",
     "Kings County",
-    "Queens County",
-    "counties"
+    "Queens County"
    ],
    "precinct_missing": [],
    "precinct_statewide": true,
@@ -6416,7 +6747,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-12T22:25:01Z",
+ "generated_at": "2026-12-13T21:52:44Z",
  "repo": "openelections-data-ny",
  "state": "ny",
  "total_counties": 62
