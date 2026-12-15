@@ -38,6 +38,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__bradford__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__bucks__precinct.csv"
     },
     {
@@ -71,6 +75,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__pa__general__clinton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__columbia__precinct.csv"
     },
     {
      "level": "precinct",
@@ -259,6 +267,7 @@
     "Bedford County",
     "Berks County",
     "Blair County",
+    "Bradford County",
     "Bucks County",
     "Butler County",
     "Cambria County",
@@ -268,6 +277,7 @@
     "Chester County",
     "Clearfield County",
     "Clinton County",
+    "Columbia County",
     "Crawford County",
     "Cumberland County",
     "Dauphin County",
@@ -314,9 +324,7 @@
     "York County"
    ],
    "precinct_missing": [
-    "Bradford County",
     "Clarion County",
-    "Columbia County",
     "Fulton County",
     "Sullivan County",
     "Warren County",
@@ -9909,7 +9917,7 @@
    "type": "primary"
   }
  ],
- "generated_at": "2026-12-13T21:52:50Z",
+ "generated_at": "2026-12-15T02:02:52Z",
  "repo": "openelections-data-pa",
  "state": "pa",
  "total_counties": 67
