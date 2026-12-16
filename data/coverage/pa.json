@@ -118,6 +118,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__pa__general__fulton__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__pa__general__greene__precinct.csv"
     },
     {
@@ -287,6 +291,7 @@
     "Fayette County",
     "Forest County",
     "Franklin County",
+    "Fulton County",
     "Greene County",
     "Huntingdon County",
     "Indiana County",
@@ -325,7 +330,6 @@
    ],
    "precinct_missing": [
     "Clarion County",
-    "Fulton County",
     "Sullivan County",
     "Warren County",
     "Wyoming County"
@@ -9917,7 +9921,7 @@
    "type": "primary"
   }
  ],
- "generated_at": "2026-12-15T02:02:52Z",
+ "generated_at": "2026-12-16T02:27:42Z",
  "repo": "openelections-data-pa",
  "state": "pa",
  "total_counties": 67
