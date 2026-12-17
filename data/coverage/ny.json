@@ -30,6 +30,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__chemung__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__ny__general__clinton__precinct.csv"
     },
     {
@@ -46,7 +50,15 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__genesee__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__ny__general__hamilton__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__jefferson__precinct.csv"
     },
     {
      "level": "precinct",
@@ -146,6 +158,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__ny__general__ulster__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__ny__general__warren__precinct.csv"
     },
     {
@@ -161,11 +177,14 @@
     "Bronx County",
     "Cattaraugus County",
     "Chautauqua County",
+    "Chemung County",
     "Clinton County",
     "Columbia County",
     "Erie County",
     "Fulton County",
+    "Genesee County",
     "Hamilton County",
+    "Jefferson County",
     "Kings County",
     "Lewis County",
     "Livingston County",
@@ -190,23 +209,21 @@
     "St. Lawrence County",
     "Sullivan County",
     "Tioga County",
+    "Ulster County",
     "Warren County",
     "Westchester County"
    ],
    "precinct_missing": [
     "Broome County",
     "Cayuga County",
-    "Chemung County",
     "Chenango County",
     "Cortland County",
     "Delaware County",
     "Dutchess County",
     "Essex County",
     "Franklin County",
-    "Genesee County",
     "Greene County",
     "Herkimer County",
-    "Jefferson County",
     "Montgomery County",
     "Nassau County",
     "Otsego County",
@@ -215,7 +232,6 @@
     "Steuben County",
     "Suffolk County",
     "Tompkins County",
-    "Ulster County",
     "Washington County",
     "Wayne County",
     "Wyoming County",
@@ -6747,7 +6763,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-16T17:22:54Z",
+ "generated_at": "2026-12-17T13:22:25Z",
  "repo": "openelections-data-ny",
  "state": "ny",
  "total_counties": 62
