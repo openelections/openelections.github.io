@@ -2370,6 +2370,10 @@
     },
     {
      "level": "precinct",
+     "path": "2018/counties/20180913__ny__primary__bronx__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2018/counties/20180913__ny__primary__broome__precinct.csv"
     },
     {
@@ -2390,6 +2394,10 @@
     },
     {
      "level": "precinct",
+     "path": "2018/counties/20180913__ny__primary__erie__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2018/counties/20180913__ny__primary__essex__precinct.csv"
     },
     {
@@ -2406,11 +2414,19 @@
     },
     {
      "level": "precinct",
+     "path": "2018/counties/20180913__ny__primary__jefferson__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2018/counties/20180913__ny__primary__lewis__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2018/counties/20180913__ny__primary__livingston__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2018/counties/20180913__ny__primary__montgomery__precinct.csv"
     },
     {
      "level": "precinct",
@@ -2485,17 +2501,21 @@
    "precinct": true,
    "precinct_counties": [
     "Albany County",
+    "Bronx County",
     "Broome County",
     "Chautauqua County",
     "Chenango County",
     "Clinton County",
     "Columbia County",
+    "Erie County",
     "Essex County",
     "Franklin County",
     "Fulton County",
     "Herkimer County",
+    "Jefferson County",
     "Lewis County",
     "Livingston County",
+    "Montgomery County",
     "Niagara County",
     "Onondaga County",
     "Ontario County",
@@ -2516,22 +2536,18 @@
    ],
    "precinct_missing": [
     "Allegany County",
-    "Bronx County",
     "Cattaraugus County",
     "Cayuga County",
     "Chemung County",
     "Cortland County",
     "Delaware County",
     "Dutchess County",
-    "Erie County",
     "Genesee County",
     "Greene County",
     "Hamilton County",
-    "Jefferson County",
     "Kings County",
     "Madison County",
     "Monroe County",
-    "Montgomery County",
     "Nassau County",
     "New York County",
     "Oneida County",
@@ -6763,7 +6779,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-17T13:22:25Z",
+ "generated_at": "2026-12-18T12:57:58Z",
  "repo": "openelections-data-ny",
  "state": "ny",
  "total_counties": 62
