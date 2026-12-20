@@ -6,6 +6,227 @@
    "county_derivable": true,
    "county_missing": [],
    "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "precinct",
+     "path": "2026/20261103__ks__general__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__anderson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__atchison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__brown__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__butler__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__cherokee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__cheyenne__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__clark__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__coffey__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__comanche__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__cowley__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__crawford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__doniphan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__douglas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__ellsworth__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__finney__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__ford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__franklin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__geary__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__harvey__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__haskell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__jackson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__jefferson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__johnson__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__kiowa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__leavenworth__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__lyon__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__miami__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__osborne__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__riley__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__rush__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__russell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__saline__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__sedgwick__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__seward__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__shawnee__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__stafford__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__stevens__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__sumner__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__thomas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ks__general__wyandotte__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Anderson County",
+    "Atchison County",
+    "Brown County",
+    "Butler County",
+    "Cherokee County",
+    "Cheyenne County",
+    "Clark County",
+    "Coffey County",
+    "Comanche County",
+    "Cowley County",
+    "Crawford County",
+    "Doniphan County",
+    "Douglas County",
+    "Ellsworth County",
+    "Finney County",
+    "Ford County",
+    "Franklin County",
+    "Geary County",
+    "Harvey County",
+    "Haskell County",
+    "Jackson County",
+    "Jefferson County",
+    "Johnson County",
+    "Kiowa County",
+    "Leavenworth County",
+    "Lyon County",
+    "Miami County",
+    "Osborne County",
+    "Riley County",
+    "Rush County",
+    "Russell County",
+    "Saline County",
+    "Sedgwick County",
+    "Seward County",
+    "Shawnee County",
+    "Stafford County",
+    "Stevens County",
+    "Sumner County",
+    "Thomas County",
+    "Wyandotte County"
+   ],
+   "precinct_missing": [],
+   "precinct_statewide": true,
+   "type": "general"
+  },
+  {
+   "county": false,
+   "county_counties": [],
+   "county_derivable": true,
+   "county_missing": [],
+   "county_statewide": false,
    "date": "2026-08-04",
    "files": [
     {
@@ -3455,7 +3676,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-19T12:26:24Z",
+ "generated_at": "2026-12-20T12:32:37Z",
  "repo": "openelections-data-ks",
  "state": "ks",
  "total_counties": 105
