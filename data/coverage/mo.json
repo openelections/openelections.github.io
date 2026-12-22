@@ -232,6 +232,14 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__atchison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__audrain__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__benton__precinct.csv"
     },
     {
@@ -241,6 +249,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__buchanan__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__butler__precinct.csv"
     },
     {
      "level": "precinct",
@@ -265,6 +277,22 @@
     {
      "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__cole__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__dade__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__douglas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__franklin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__gasconade__precinct.csv"
     },
     {
      "level": "precinct",
@@ -304,11 +332,23 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__livingston__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__marion__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__mcdonald__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__moniteau__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__new_madrid__precinct.csv"
     },
     {
      "level": "precinct",
@@ -320,7 +360,27 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__ozark__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__perry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__pettis__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__platte__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__putnam__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__ripley__precinct.csv"
     },
     {
      "level": "precinct",
@@ -356,6 +416,18 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__warren__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260804__mo__primary__webster__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260804__mo__primary__worth__precinct.csv"
     }
    ],
@@ -363,15 +435,22 @@
    "precinct": true,
    "precinct_counties": [
     "Adair County",
+    "Atchison County",
+    "Audrain County",
     "Benton County",
     "Boone County",
     "Buchanan County",
+    "Butler County",
     "Camden County",
     "Cape Girardeau County",
     "Chariton County",
     "Christian County",
     "Clay County",
     "Cole County",
+    "Dade County",
+    "Douglas County",
+    "Franklin County",
+    "Gasconade County",
     "Greene County",
     "Henry County",
     "Hickory County",
@@ -380,11 +459,19 @@
     "Jasper County",
     "Lawrence County",
     "Lincoln County",
+    "Livingston County",
     "Marion County",
     "McDonald County",
+    "Moniteau County",
+    "New Madrid County",
     "Newton County",
     "Nodaway County",
+    "Ozark County",
+    "Perry County",
+    "Pettis County",
     "Platte County",
+    "Putnam County",
+    "Ripley County",
     "Scott County",
     "St. Charles County",
     "St. Francois County",
@@ -392,19 +479,19 @@
     "Ste. Genevieve County",
     "Stoddard County",
     "Stone County",
+    "Warren County",
+    "Washington County",
+    "Webster County",
     "Worth County",
     "kansas city",
     "st louis city"
    ],
    "precinct_missing": [
     "Andrew County",
-    "Atchison County",
-    "Audrain County",
     "Barry County",
     "Barton County",
     "Bates County",
     "Bollinger County",
-    "Butler County",
     "Caldwell County",
     "Callaway County",
     "Carroll County",
@@ -415,15 +502,11 @@
     "Clinton County",
     "Cooper County",
     "Crawford County",
-    "Dade County",
     "Dallas County",
     "Daviess County",
     "DeKalb County",
     "Dent County",
-    "Douglas County",
     "Dunklin County",
-    "Franklin County",
-    "Gasconade County",
     "Gentry County",
     "Grundy County",
     "Harrison County",
@@ -437,34 +520,26 @@
     "Lafayette County",
     "Lewis County",
     "Linn County",
-    "Livingston County",
     "Macon County",
     "Madison County",
     "Maries County",
     "Mercer County",
     "Miller County",
     "Mississippi County",
-    "Moniteau County",
     "Monroe County",
     "Montgomery County",
     "Morgan County",
-    "New Madrid County",
     "Oregon County",
     "Osage County",
-    "Ozark County",
     "Pemiscot County",
-    "Perry County",
-    "Pettis County",
     "Phelps County",
     "Pike County",
     "Polk County",
     "Pulaski County",
-    "Putnam County",
     "Ralls County",
     "Randolph County",
     "Ray County",
     "Reynolds County",
-    "Ripley County",
     "Saline County",
     "Schuyler County",
     "Scotland County",
@@ -475,10 +550,7 @@
     "Taney County",
     "Texas County",
     "Vernon County",
-    "Warren County",
-    "Washington County",
     "Wayne County",
-    "Webster County",
     "Wright County"
    ],
    "precinct_statewide": false,
@@ -6661,7 +6733,7 @@
    "type": "primary"
   }
  ],
- "generated_at": "2026-12-21T15:41:38Z",
+ "generated_at": "2026-12-22T14:17:00Z",
  "repo": "openelections-data-mo",
  "state": "mo",
  "total_counties": 114
