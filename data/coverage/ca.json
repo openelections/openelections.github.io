@@ -1,6 +1,286 @@
 {
  "elections": [
   {
+   "county": false,
+   "county_counties": [],
+   "county_derivable": true,
+   "county_missing": [],
+   "county_statewide": false,
+   "date": "2026-11-03",
+   "files": [
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__alameda__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__alpine__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__butte__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__colusa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__contra_costa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__del_norte__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__el_dorado__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__fresno__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__glenn__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__humboldt__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__inyo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__kern__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__kings__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__lake__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__lassen__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__los_angeles__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__madera__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__marin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__mariposa__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__mendocino__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__merced__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__modoc__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__mono__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__monterey__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__nevada__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__orange__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__placer__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__riverside__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__sacramento__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_benito__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_bernardino__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_diego__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_francisco__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_joaquin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_luis_obispo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__san_mateo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__santa_barbara__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__santa_clara__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__santa_cruz__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__shasta__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__sierra__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__solano__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__sonoma__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__stanislaus__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__sutter__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__trinity__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__tulare__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__tuolumne__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__ventura__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__yolo__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__ca__general__yuba__precinct.csv"
+    }
+   ],
+   "label": "",
+   "precinct": true,
+   "precinct_counties": [
+    "Alameda County",
+    "Alpine County",
+    "Butte County",
+    "Colusa County",
+    "Contra Costa County",
+    "Del Norte County",
+    "El Dorado County",
+    "Fresno County",
+    "Glenn County",
+    "Humboldt County",
+    "Inyo County",
+    "Kern County",
+    "Kings County",
+    "Lake County",
+    "Lassen County",
+    "Los Angeles County",
+    "Madera County",
+    "Marin County",
+    "Mariposa County",
+    "Mendocino County",
+    "Merced County",
+    "Modoc County",
+    "Mono County",
+    "Monterey County",
+    "Nevada County",
+    "Orange County",
+    "Placer County",
+    "Riverside County",
+    "Sacramento County",
+    "San Benito County",
+    "San Bernardino County",
+    "San Diego County",
+    "San Francisco County",
+    "San Joaquin County",
+    "San Luis Obispo County",
+    "San Mateo County",
+    "Santa Barbara County",
+    "Santa Clara County",
+    "Santa Cruz County",
+    "Shasta County",
+    "Sierra County",
+    "Solano County",
+    "Sonoma County",
+    "Stanislaus County",
+    "Sutter County",
+    "Trinity County",
+    "Tulare County",
+    "Tuolumne County",
+    "Ventura County",
+    "Yolo County",
+    "Yuba County"
+   ],
+   "precinct_missing": [
+    "Amador County",
+    "Calaveras County",
+    "Imperial County",
+    "Napa County",
+    "Plumas County",
+    "Siskiyou County",
+    "Tehama County"
+   ],
+   "precinct_statewide": false,
+   "type": "general"
+  },
+  {
    "county": true,
    "county_counties": [],
    "county_derivable": false,
@@ -3791,7 +4071,7 @@
    "type": "general"
   }
  ],
- "generated_at": "2026-12-23T13:58:30Z",
+ "generated_at": "2026-12-24T14:01:44Z",
  "repo": "openelections-data-ca",
  "state": "ca",
  "total_counties": 58

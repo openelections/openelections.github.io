@@ -26,11 +26,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__armstrong__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__atascosa__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__austin__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bailey__precinct.csv"
     },
     {
      "level": "precinct",
@@ -43,6 +51,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__bell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__bexar__precinct.csv"
     },
     {
      "level": "precinct",
@@ -134,6 +146,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__coryell__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__dawson__precinct.csv"
     },
     {
@@ -154,6 +170,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__dimmit__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__ector__precinct.csv"
     },
     {
@@ -167,6 +187,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__ellis__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__fannin__precinct.csv"
     },
     {
      "level": "precinct",
@@ -194,11 +218,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__garza__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__gillespie__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__glasscock__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__gonzales__precinct.csv"
     },
     {
      "level": "precinct",
@@ -215,6 +247,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__hale__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hardeman__precinct.csv"
     },
     {
      "level": "precinct",
@@ -262,6 +298,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__hunt__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__hutchinson__precinct.csv"
     },
     {
@@ -282,6 +322,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__jefferson__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__jim_hogg__precinct.csv"
     },
     {
@@ -290,11 +334,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__johnson__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__jones__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__karnes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__kaufman__precinct.csv"
     },
     {
      "level": "precinct",
@@ -315,6 +367,18 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__kleberg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__la_salle__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__lampasas__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__lavaca__precinct.csv"
     },
     {
      "level": "precinct",
@@ -342,6 +406,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__loving__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__lubbock__precinct.csv"
     },
     {
@@ -351,6 +419,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__madison__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__marion__precinct.csv"
     },
     {
      "level": "precinct",
@@ -370,7 +442,23 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__midland__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__milam__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__mills__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__mitchell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__montgomery__precinct.csv"
     },
     {
      "level": "precinct",
@@ -394,6 +482,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__nueces__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__ochiltree__precinct.csv"
     },
     {
@@ -406,6 +498,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__panola__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__parker__precinct.csv"
     },
     {
@@ -414,7 +510,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__pecos__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__polk__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__potter__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__rains__precinct.csv"
     },
     {
      "level": "precinct",
@@ -446,7 +554,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__rusk__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__sabine__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__san_jacinto__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__san_patricio__precinct.csv"
     },
     {
      "level": "precinct",
@@ -510,6 +630,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__victoria__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__walker__precinct.csv"
     },
     {
@@ -518,7 +642,15 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__ward__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20261103__tx__general__washington__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__williamson__precinct.csv"
     },
     {
      "level": "precinct",
@@ -531,6 +663,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20261103__tx__general__wise__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20261103__tx__general__young__precinct.csv"
     }
    ],
    "label": "",
@@ -539,11 +675,14 @@
     "Anderson County",
     "Aransas County",
     "Archer County",
+    "Armstrong County",
     "Atascosa County",
     "Austin County",
+    "Bailey County",
     "Bandera County",
     "Bastrop County",
     "Bell County",
+    "Bexar County",
     "Blanco County",
     "Bosque County",
     "Bowie County",
@@ -566,27 +705,33 @@
     "Comal County",
     "Comanche County",
     "Cooke County",
+    "Coryell County",
     "Dawson County",
     "DeWitt County",
     "Delta County",
     "Denton County",
     "Dickens County",
+    "Dimmit County",
     "Ector County",
     "Edwards County",
     "El Paso County",
     "Ellis County",
+    "Fannin County",
     "Fayette County",
     "Fisher County",
     "Fort Bend County",
     "Franklin County",
     "Gaines County",
     "Galveston County",
+    "Garza County",
     "Gillespie County",
     "Glasscock County",
+    "Gonzales County",
     "Gray County",
     "Grayson County",
     "Gregg County",
     "Hale County",
+    "Hardeman County",
     "Harris County",
     "Harrison County",
     "Hays County",
@@ -598,45 +743,63 @@
     "Houston County",
     "Howard County",
     "Hudspeth County",
+    "Hunt County",
     "Hutchinson County",
     "Irion County",
     "Jack County",
     "Jasper County",
     "Jeff Davis County",
+    "Jefferson County",
     "Jim Hogg County",
     "Jim Wells County",
+    "Johnson County",
     "Jones County",
     "Karnes County",
+    "Kaufman County",
     "Kendall County",
     "Kenedy County",
     "Kerr County",
     "Kimble County",
     "Kleberg County",
+    "La Salle County",
+    "Lampasas County",
+    "Lavaca County",
     "Leon County",
     "Liberty County",
     "Limestone County",
     "Lipscomb County",
     "Live Oak County",
     "Llano County",
+    "Loving County",
     "Lubbock County",
     "Lynn County",
     "Madison County",
+    "Marion County",
     "Matagorda County",
     "McCulloch County",
     "McLennan County",
     "Medina County",
+    "Midland County",
+    "Milam County",
+    "Mills County",
     "Mitchell County",
+    "Montgomery County",
     "Moore County",
     "Nacogdoches County",
     "Navarro County",
     "Newton County",
     "Nolan County",
+    "Nueces County",
     "Ochiltree County",
     "Oldham County",
     "Palo Pinto County",
+    "Panola County",
     "Parker County",
     "Parmer County",
+    "Pecos County",
+    "Polk County",
     "Potter County",
+    "Rains County",
     "Randall County",
     "Red River County",
     "Reeves County",
@@ -644,7 +807,10 @@
     "Roberts County",
     "Rockwall County",
     "Runnels County",
+    "Rusk County",
+    "Sabine County",
     "San Jacinto County",
+    "San Patricio County",
     "Scurry County",
     "Sherman County",
     "Smith County",
@@ -660,21 +826,22 @@
     "Upshur County",
     "Uvalde County",
     "Van Zandt County",
+    "Victoria County",
     "Walker County",
     "Waller County",
+    "Ward County",
     "Washington County",
+    "Williamson County",
     "Wilson County",
     "Winkler County",
-    "Wise County"
+    "Wise County",
+    "Young County"
    ],
    "precinct_missing": [
     "Andrews County",
     "Angelina County",
-    "Armstrong County",
-    "Bailey County",
     "Baylor County",
     "Bee County",
-    "Bexar County",
     "Borden County",
     "Brazos County",
     "Brooks County",
@@ -687,7 +854,6 @@
     "Coke County",
     "Coleman County",
     "Concho County",
-    "Coryell County",
     "Cottle County",
     "Crane County",
     "Crockett County",
@@ -696,74 +862,48 @@
     "Dallam County",
     "Dallas County",
     "Deaf Smith County",
-    "Dimmit County",
     "Donley County",
     "Duval County",
     "Eastland County",
     "Erath County",
     "Falls County",
-    "Fannin County",
     "Floyd County",
     "Foard County",
     "Freestone County",
     "Frio County",
-    "Garza County",
     "Goliad County",
-    "Gonzales County",
     "Grimes County",
     "Guadalupe County",
     "Hall County",
     "Hamilton County",
     "Hansford County",
-    "Hardeman County",
     "Hardin County",
     "Hartley County",
     "Haskell County",
     "Hill County",
     "Hockley County",
-    "Hunt County",
     "Jackson County",
-    "Jefferson County",
-    "Johnson County",
-    "Kaufman County",
     "Kent County",
     "King County",
     "Kinney County",
     "Knox County",
-    "La Salle County",
     "Lamar County",
     "Lamb County",
-    "Lampasas County",
-    "Lavaca County",
     "Lee County",
-    "Loving County",
-    "Marion County",
     "Martin County",
     "Mason County",
     "Maverick County",
     "McMullen County",
     "Menard County",
-    "Midland County",
-    "Milam County",
-    "Mills County",
     "Montague County",
-    "Montgomery County",
     "Morris County",
     "Motley County",
-    "Nueces County",
     "Orange County",
-    "Panola County",
-    "Pecos County",
-    "Polk County",
     "Presidio County",
-    "Rains County",
     "Reagan County",
     "Real County",
     "Robertson County",
-    "Rusk County",
-    "Sabine County",
     "San Augustine County",
-    "San Patricio County",
     "San Saba County",
     "Schleicher County",
     "Shackelford County",
@@ -778,18 +918,14 @@
     "Tyler County",
     "Upton County",
     "Val Verde County",
-    "Victoria County",
-    "Ward County",
     "Webb County",
     "Wharton County",
     "Wheeler County",
     "Wichita County",
     "Wilbarger County",
     "Willacy County",
-    "Williamson County",
     "Wood County",
     "Yoakum County",
-    "Young County",
     "Zapata County",
     "Zavala County"
    ],
@@ -822,11 +958,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__austin__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__bell__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__bexar__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__bowie__precinct.csv"
     },
     {
      "level": "precinct",
@@ -846,6 +990,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__callahan__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__cherokee__precinct.csv"
     },
     {
@@ -858,11 +1006,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__comal__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__cooke__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__coryell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__denton__precinct.csv"
     },
     {
      "level": "precinct",
@@ -890,6 +1046,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__galveston__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__gillespie__precinct.csv"
     },
     {
@@ -898,11 +1058,27 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__gregg__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__grimes__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__hamilton__precinct.csv"
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__harris__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__haskell__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__hemphill__precinct.csv"
     },
     {
      "level": "precinct",
@@ -914,6 +1090,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__howard__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__jasper__precinct.csv"
     },
     {
@@ -922,11 +1102,27 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__jim_wells__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__jones__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__karnes__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__kaufman__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__kenedy__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__lamar__precinct.csv"
     },
     {
      "level": "precinct",
@@ -946,6 +1142,10 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__llano__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__marion__precinct.csv"
     },
     {
@@ -955,6 +1155,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__medina__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__mitchell__precinct.csv"
     },
     {
      "level": "precinct",
@@ -978,11 +1182,19 @@
     },
     {
      "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__oldham__precinct.csv"
+    },
+    {
+     "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__panola__precinct.csv"
     },
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__parker__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__pecos__precinct.csv"
     },
     {
      "level": "precinct",
@@ -995,6 +1207,18 @@
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__randall__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__refugio__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__scurry__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__starr__precinct.csv"
     },
     {
      "level": "precinct",
@@ -1011,6 +1235,10 @@
     {
      "level": "precinct",
      "path": "2026/counties/20260303__tx__primary__tom_green__precinct.csv"
+    },
+    {
+     "level": "precinct",
+     "path": "2026/counties/20260303__tx__primary__travis__precinct.csv"
     },
     {
      "level": "precinct",
@@ -1035,54 +1263,77 @@
     "Archer County",
     "Armstrong County",
     "Atascosa County",
+    "Austin County",
     "Bell County",
     "Bexar County",
+    "Bowie County",
     "Brazos County",
     "Brooks County",
     "Burnet County",
     "Caldwell County",
+    "Callahan County",
     "Cherokee County",
     "Coleman County",
     "Collin County",
+    "Comal County",
     "Cooke County",
     "Coryell County",
     "DeWitt County",
+    "Denton County",
     "El Paso County",
     "Ellis County",
     "Fayette County",
     "Franklin County",
     "Gaines County",
+    "Galveston County",
     "Gillespie County",
     "Grayson County",
+    "Gregg County",
+    "Grimes County",
     "Hamilton County",
+    "Harris County",
     "Haskell County",
+    "Hemphill County",
     "Hidalgo County",
     "Houston County",
+    "Howard County",
     "Jasper County",
     "Jim Hogg County",
+    "Jim Wells County",
     "Jones County",
     "Karnes County",
+    "Kaufman County",
+    "Kenedy County",
+    "Lamar County",
     "Lee County",
     "Leon County",
     "Liberty County",
     "Limestone County",
+    "Llano County",
     "Marion County",
     "McLennan County",
     "Medina County",
+    "Mitchell County",
     "Montgomery County",
     "Moore County",
     "Navarro County",
     "Newton County",
     "Ochiltree County",
+    "Oldham County",
     "Panola County",
     "Parker County",
+    "Pecos County",
     "Potter County",
     "Rains County",
     "Randall County",
+    "Refugio County",
+    "Scurry County",
+    "Starr County",
     "Sutton County",
     "Tarrant County",
     "Terrell County",
     "Tom Green County",
+    "Travis County",
     "Van Zandt County",
     "Washington County",
     "Willacy County",
@@ -1093,7 +1344,6 @@
     "Andrews County",
     "Angelina County",
     "Aransas County",
-    "Austin County",
     "Bailey County",
     "Bandera County",
     "Bastrop County",
@@ -1102,14 +1352,12 @@
     "Blanco County",
     "Borden County",
     "Bosque County",
-    "Bowie County",
     "Brazoria County",
     "Brewster County",
     "Briscoe County",
     "Brown County",
     "Burleson County",
     "Calhoun County",
-    "Callahan County",
     "Cameron County",
     "Camp County",
     "Carson County",
@@ -1122,7 +1370,6 @@
     "Coke County",
     "Collingsworth County",
     "Colorado County",
-    "Comal County",
     "Comanche County",
     "Concho County",
     "Cottle County",
@@ -1135,7 +1382,6 @@
     "Dawson County",
     "Deaf Smith County",
     "Delta County",
-    "Denton County",
     "Dickens County",
     "Dimmit County",
     "Donley County",
@@ -1152,31 +1398,25 @@
     "Fort Bend County",
     "Freestone County",
     "Frio County",
-    "Galveston County",
     "Garza County",
     "Glasscock County",
     "Goliad County",
     "Gonzales County",
     "Gray County",
-    "Gregg County",
-    "Grimes County",
     "Guadalupe County",
     "Hale County",
     "Hall County",
     "Hansford County",
     "Hardeman County",
     "Hardin County",
-    "Harris County",
     "Harrison County",
     "Hartley County",
     "Hays County",
-    "Hemphill County",
     "Henderson County",
     "Hill County",
     "Hockley County",
     "Hood County",
     "Hopkins County",
-    "Howard County",
     "Hudspeth County",
     "Hunt County",
     "Hutchinson County",
@@ -1185,11 +1425,8 @@
     "Jackson County",
     "Jeff Davis County",
     "Jefferson County",
-    "Jim Wells County",
     "Johnson County",
-    "Kaufman County",
     "Kendall County",
-    "Kenedy County",
     "Kent County",
     "Kerr County",
     "Kimble County",
@@ -1198,13 +1435,11 @@
     "Kleberg County",
     "Knox County",
     "La Salle County",
-    "Lamar County",
     "Lamb County",
     "Lampasas County",
     "Lavaca County",
     "Lipscomb County",
     "Live Oak County",
-    "Llano County",
     "Loving County",
     "Lubbock County",
     "Lynn County",
@@ -1219,25 +1454,21 @@
     "Midland County",
     "Milam County",
     "Mills County",
-    "Mitchell County",
     "Montague County",
     "Morris County",
     "Motley County",
     "Nacogdoches County",
     "Nolan County",
     "Nueces County",
-    "Oldham County",
     "Orange County",
     "Palo Pinto County",
     "Parmer County",
-    "Pecos County",
     "Polk County",
     "Presidio County",
     "Reagan County",
     "Real County",
     "Red River County",
     "Reeves County",
-    "Refugio County",
     "Roberts County",
     "Robertson County",
     "Rockwall County",
@@ -1249,13 +1480,11 @@
     "San Patricio County",
     "San Saba County",
     "Schleicher County",
-    "Scurry County",
     "Shackelford County",
     "Shelby County",
     "Sherman County",
     "Smith County",
     "Somervell County",
-    "Starr County",
     "Stephens County",
     "Sterling County",
     "Stonewall County",
@@ -1264,7 +1493,6 @@
     "Terry County",
     "Throckmorton County",
     "Titus County",
-    "Travis County",
     "Trinity County",
     "Tyler County",
     "Upshur County",
@@ -38052,7 +38280,7 @@
    "type": "special"
   }
  ],
- "generated_at": "2026-12-23T13:59:22Z",
+ "generated_at": "2026-12-24T14:03:47Z",
  "repo": "openelections-data-tx",
  "state": "tx",
  "total_counties": 254
